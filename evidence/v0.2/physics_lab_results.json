@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "desc": "LumenwoodWorld & PlayerController instantiated",
+      "detail": "node=PlayerHero",
+      "id": "SYS-00",
+      "pass": true
+    },
+    {
+      "desc": "Terrain collider matches analytical height_at",
+      "detail": "max_err=0.140m",
+      "id": "PHYS-01",
+      "pass": true
+    },
+    {
+      "desc": "Smooth cross-riverbed bathymetry (no sharp cyan steps)",
+      "detail": "max_dx_step=0.147m (dx=0.33m)",
+      "id": "WATER-01",
+      "pass": true
+    },
+    {
+      "desc": "Broken bridge center gap has ZERO pre-repair deck collider",
+      "detail": "phantom_hits=0",
+      "id": "PHYS-03",
+      "pass": true
+    },
+    {
+      "desc": "Player falls through broken bridge gap into river water",
+      "detail": "y=-1.72",
+      "id": "PHYS-03B",
+      "pass": true
+    },
+    {
+      "desc": "WaterBody states DRY->WADE->DEEP->SWIM(hyst)->EXIT->HAZARD",
+      "detail": "states=0/1/2/3/3/4/5",
+      "id": "WATER-02",
+      "pass": true
+    },
+    {
+      "desc": "Repaired bridge span has continuous flat walkable collider",
+      "detail": "y=[1.48..1.48]",
+      "id": "PHYS-04",
+      "pass": true
+    },
+    {
+      "desc": "Forest/gorge/camp/bridge StaticBody3D colliders populated",
+      "detail": "shapes=95",
+      "id": "PHYS-05",
+      "pass": true
+    },
+    {
+      "desc": "Camera SpringArm3D configured against world collision mask",
+      "detail": "mask=1 len=5.15",
+      "id": "PHYS-06",
+      "pass": true
+    }
+  ],
+  "failed": 0,
+  "passed": 9
+}
