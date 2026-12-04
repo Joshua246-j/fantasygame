@@ -1,0 +1,68 @@
+{
+  "failed": [],
+  "passed": [
+    "MainMenu loaded cleanly",
+    "Player and CameraRig spawned in LumenwoodWorld",
+    "Player plays live animation on spawn (Idle)",
+    "Sword stows on the hip",
+    "Sword returns to the right hand",
+    "Blocking equips the shield",
+    "West Broken Bridge approach has solid floor collision (y=1.43)",
+    "Broken Bridge center gap has NO invisible collider (hero dropped to y=-1.51)",
+    "Bridge repair quest succeeds with 5 timber",
+    "Repaired Center Bridge supports player cleanly (y=1.50)",
+    "Courtyard Fort Wall collider blocks movement (z=-1.49)",
+    "Ruin Guardian defeat advances quest to Sanctuary",
+    "Sanctuary stone floor supports player cleanly (y=4.41)",
+    "Sanctuary Beacon restores cleanly after Guardian defeat",
+    "SaveManager writes savegame.json cleanly",
+    "SaveManager reloads persisted state cleanly"
+  ],
+  "zone_perf": [
+    {
+      "avg_fps": 14.1,
+      "draws": 936,
+      "minimum_frame_fps": 7.5,
+      "prims": 1100707,
+      "static_ram_mb": 143.3,
+      "vram_mb": 1585.9,
+      "zone": "ForestGlade"
+    },
+    {
+      "avg_fps": 12.9,
+      "draws": 805,
+      "minimum_frame_fps": 7.8,
+      "prims": 1025020,
+      "static_ram_mb": 143.3,
+      "vram_mb": 1585.9,
+      "zone": "RiverBank"
+    },
+    {
+      "avg_fps": 11.1,
+      "draws": 316,
+      "minimum_frame_fps": 7.5,
+      "prims": 545819,
+      "static_ram_mb": 143.3,
+      "vram_mb": 1585.9,
+      "zone": "WaterfallGorge"
+    },
+    {
+      "avg_fps": 16.1,
+      "draws": 460,
+      "minimum_frame_fps": 7.3,
+      "prims": 710600,
+      "static_ram_mb": 143.3,
+      "vram_mb": 1585.9,
+      "zone": "CourtyardGate"
+    },
+    {
+      "avg_fps": 20.0,
+      "draws": 176,
+      "minimum_frame_fps": 7.3,
+      "prims": 410619,
+      "static_ram_mb": 143.4,
+      "vram_mb": 1585.9,
+      "zone": "Sanctuary"
+    }
+  ]
+}
