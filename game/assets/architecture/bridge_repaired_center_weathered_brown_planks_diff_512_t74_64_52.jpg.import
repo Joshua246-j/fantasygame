@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://qiabk2of4n6e"
+path.bptc="res://.godot/imported/bridge_repaired_center_weathered_brown_planks_diff_512_t74_64_52.jpg-9652f08d1b26b310595ca1b65a8d4852.bptc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "94f3087cf337c050b430a23d95eae219"
+}
+
+[deps]
+
+source_file="res://assets/architecture/bridge_repaired_center_weathered_brown_planks_diff_512_t74_64_52.jpg"
+dest_files=["res://.godot/imported/bridge_repaired_center_weathered_brown_planks_diff_512_t74_64_52.jpg-9652f08d1b26b310595ca1b65a8d4852.bptc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=true
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1
