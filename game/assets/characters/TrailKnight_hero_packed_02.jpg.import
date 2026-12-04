@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bdu7rci7cfyn2"
+path.bptc="res://.godot/imported/TrailKnight_hero_packed_02.jpg-45c678ecf6f0620cb5ae4200a66f29d8.bptc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "45f5185426489826e733842c11099536"
+}
+
+[deps]
+
+source_file="res://assets/characters/TrailKnight_hero_packed_02.jpg"
+dest_files=["res://.godot/imported/TrailKnight_hero_packed_02.jpg-45c678ecf6f0620cb5ae4200a66f29d8.bptc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=true
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1
