@@ -1,0 +1,1002 @@
+{
+  "total_glbs": 84,
+  "total_mb": 113.73,
+  "errors": [],
+  "glbs": [
+    {
+      "bytes": 2773148,
+      "meshes": 42,
+      "images": 12,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "architecture/bridge_broken_east.glb"
+    },
+    {
+      "bytes": 2773128,
+      "meshes": 42,
+      "images": 12,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "architecture/bridge_broken_west.glb"
+    },
+    {
+      "bytes": 1680824,
+      "meshes": 33,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "architecture/bridge_repaired_center.glb"
+    },
+    {
+      "bytes": 1206168,
+      "meshes": 7,
+      "images": 9,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "architecture/bridge_rubble.glb"
+    },
+    {
+      "bytes": 1492300,
+      "meshes": 4,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/castle_iron_gate.glb"
+    },
+    {
+      "bytes": 1689148,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/distant_keep_castle.glb"
+    },
+    {
+      "bytes": 2839564,
+      "meshes": 1,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/fort_piece_01.glb"
+    },
+    {
+      "bytes": 2833288,
+      "meshes": 1,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/fort_piece_02.glb"
+    },
+    {
+      "bytes": 2804120,
+      "meshes": 1,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/fort_piece_03.glb"
+    },
+    {
+      "bytes": 2706648,
+      "meshes": 1,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/fort_piece_04.glb"
+    },
+    {
+      "bytes": 2753444,
+      "meshes": 1,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/fort_piece_05.glb"
+    },
+    {
+      "bytes": 1230600,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/knight_memorial_statue.glb"
+    },
+    {
+      "bytes": 927956,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/mossy_brick_rubble.glb"
+    },
+    {
+      "bytes": 941528,
+      "meshes": 4,
+      "images": 0,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [],
+      "path": "architecture/royal_throne_gothic.glb"
+    },
+    {
+      "bytes": 1627912,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/ruined_chapel.glb"
+    },
+    {
+      "bytes": 825812,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/sanctuary_rotunda.glb"
+    },
+    {
+      "bytes": 1785436,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/sanctuary_statue.glb"
+    },
+    {
+      "bytes": 376364,
+      "meshes": 1,
+      "images": 1,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/temple_arch_01.glb"
+    },
+    {
+      "bytes": 766352,
+      "meshes": 1,
+      "images": 2,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "architecture/temple_arch_02.glb"
+    },
+    {
+      "bytes": 5340860,
+      "meshes": 34,
+      "images": 22,
+      "animations": [
+        "A_TPose",
+        "Crouch_Fwd_Loop",
+        "Crouch_Idle_Loop",
+        "Death01",
+        "Fixing_Kneeling",
+        "Hit_Chest",
+        "Idle_Loop",
+        "Interact",
+        "Jog_Fwd_Loop",
+        "Jump_Land",
+        "Jump_Loop",
+        "Jump_Start",
+        "PickUp_Table",
+        "Punch_Cross",
+        "Roll",
+        "Spell_Simple_Enter",
+        "Spell_Simple_Idle_Loop",
+        "Spell_Simple_Shoot",
+        "Sprint_Loop",
+        "Swim_Fwd_Loop",
+        "Swim_Idle_Loop",
+        "Sword_Attack",
+        "Sword_Idle",
+        "Walk_Loop"
+      ],
+      "skins": 1,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "characters/HeroAdventurer.glb"
+    },
+    {
+      "bytes": 5008396,
+      "meshes": 31,
+      "images": 18,
+      "animations": [
+        "A_TPose",
+        "Crouch_Fwd_Loop",
+        "Crouch_Idle_Loop",
+        "Death01",
+        "Fixing_Kneeling",
+        "Hit_Chest",
+        "Idle_Loop",
+        "Interact",
+        "Jog_Fwd_Loop",
+        "Jump_Land",
+        "Jump_Loop",
+        "Jump_Start",
+        "PickUp_Table",
+        "Punch_Cross",
+        "Roll",
+        "Spell_Simple_Enter",
+        "Spell_Simple_Idle_Loop",
+        "Spell_Simple_Shoot",
+        "Sprint_Loop",
+        "Swim_Fwd_Loop",
+        "Swim_Idle_Loop",
+        "Sword_Attack",
+        "Sword_Idle",
+        "Walk_Loop"
+      ],
+      "skins": 1,
+      "mimetypes": [
+        "image/jpeg"
+      ],
+      "path": "characters/TrailKnight.glb"
+    },
+    {
+      "bytes": 1362220,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "equipment/guardian_hammer.glb"
+    },
+    {
+      "bytes": 1519116,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "equipment/hero_longsword.glb"
+    },
+    {
+      "bytes": 2095088,
+      "meshes": 3,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "equipment/hero_shield.glb"
+    },
+    {
+      "bytes": 119016,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/autumn_leaf_scan.glb"
+    },
+    {
+      "bytes": 1424524,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/bark_debris_01.glb"
+    },
+    {
+      "bytes": 1423920,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/bark_debris_02.glb"
+    },
+    {
+      "bytes": 1432048,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/bark_debris_03.glb"
+    },
+    {
+      "bytes": 3329676,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/boulder_mossy_01.glb"
+    },
+    {
+      "bytes": 1313884,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/cliff_long_01.glb"
+    },
+    {
+      "bytes": 1384160,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/cliff_ridge_02.glb"
+    },
+    {
+      "bytes": 1509232,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/cliff_waterfall_wall.glb"
+    },
+    {
+      "bytes": 1423732,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/fallen_log_01.glb"
+    },
+    {
+      "bytes": 714768,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/fern_clump_01.glb"
+    },
+    {
+      "bytes": 714644,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/fern_clump_02.glb"
+    },
+    {
+      "bytes": 698820,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/fern_clump_03.glb"
+    },
+    {
+      "bytes": 907428,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/forest_mushroom.glb"
+    },
+    {
+      "bytes": 1174360,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/forest_roots_01.glb"
+    },
+    {
+      "bytes": 1158764,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/forest_roots_02.glb"
+    },
+    {
+      "bytes": 1159800,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/forest_roots_03.glb"
+    },
+    {
+      "bytes": 1155224,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/forest_roots_04.glb"
+    },
+    {
+      "bytes": 354780,
+      "meshes": 1,
+      "images": 2,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/grass_clump_scanned.glb"
+    },
+    {
+      "bytes": 16204,
+      "meshes": 1,
+      "images": 1,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/grass_tuft_lush.glb"
+    },
+    {
+      "bytes": 489504,
+      "meshes": 12,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/moss_ground_patch.glb"
+    },
+    {
+      "bytes": 864968,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/mossy_rock_01.glb"
+    },
+    {
+      "bytes": 867420,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/mossy_rock_02.glb"
+    },
+    {
+      "bytes": 859556,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/mossy_rock_03.glb"
+    },
+    {
+      "bytes": 861696,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/mossy_rock_04.glb"
+    },
+    {
+      "bytes": 2736236,
+      "meshes": 2,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/pine_roots.glb"
+    },
+    {
+      "bytes": 1559432,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/river_rocks_cluster.glb"
+    },
+    {
+      "bytes": 1046700,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/river_stone_01.glb"
+    },
+    {
+      "bytes": 1045572,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/river_stone_02.glb"
+    },
+    {
+      "bytes": 1045560,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/river_stone_03.glb"
+    },
+    {
+      "bytes": 1043712,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/river_stone_04.glb"
+    },
+    {
+      "bytes": 1338296,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/rock_face_01.glb"
+    },
+    {
+      "bytes": 1433476,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/rock_face_02.glb"
+    },
+    {
+      "bytes": 1408032,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/root_cluster_01.glb"
+    },
+    {
+      "bytes": 1074652,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/scan_boulder.glb"
+    },
+    {
+      "bytes": 955100,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/scan_fallen_log.glb"
+    },
+    {
+      "bytes": 576776,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/scan_fern.glb"
+    },
+    {
+      "bytes": 1802684,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/scan_stump.glb"
+    },
+    {
+      "bytes": 953924,
+      "meshes": 4,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/shrub_bush_01.glb"
+    },
+    {
+      "bytes": 516172,
+      "meshes": 2,
+      "images": 4,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "nature/tree_oak_ancient.glb"
+    },
+    {
+      "bytes": 522824,
+      "meshes": 2,
+      "images": 4,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "nature/tree_oak_golden.glb"
+    },
+    {
+      "bytes": 789024,
+      "meshes": 2,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "nature/tree_pine_medium.glb"
+    },
+    {
+      "bytes": 789020,
+      "meshes": 2,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "nature/tree_pine_tall.glb"
+    },
+    {
+      "bytes": 1437164,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/tree_stump_01.glb"
+    },
+    {
+      "bytes": 959676,
+      "meshes": 2,
+      "images": 5,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "nature/tree_willow_01.glb"
+    },
+    {
+      "bytes": 808228,
+      "meshes": 2,
+      "images": 5,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "nature/tree_willow_02.glb"
+    },
+    {
+      "bytes": 517016,
+      "meshes": 2,
+      "images": 4,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "path": "nature/tree_willow_moss.glb"
+    },
+    {
+      "bytes": 986584,
+      "meshes": 6,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/wildflower_patch_01.glb"
+    },
+    {
+      "bytes": 2176284,
+      "meshes": 4,
+      "images": 6,
+      "animations": [
+        "Die.000",
+        "Die.001",
+        "Eat.001",
+        "Idle",
+        "Idle.000",
+        "Idle.001",
+        "LookAround.000",
+        "LookAround.001",
+        "Run",
+        "Stand"
+      ],
+      "skins": 1,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "nature/woodland_deer.glb"
+    },
+    {
+      "bytes": 2138692,
+      "meshes": 1,
+      "images": 9,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/banner_01.glb"
+    },
+    {
+      "bytes": 2137132,
+      "meshes": 1,
+      "images": 9,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/banner_02.glb"
+    },
+    {
+      "bytes": 759928,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/camp_pumpkin.glb"
+    },
+    {
+      "bytes": 1225332,
+      "meshes": 2,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/iron_lantern.glb"
+    },
+    {
+      "bytes": 793776,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/smith_anvil.glb"
+    },
+    {
+      "bytes": 1217756,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/stone_brazier.glb"
+    },
+    {
+      "bytes": 1650184,
+      "meshes": 5,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/treasure_chest.glb"
+    },
+    {
+      "bytes": 1309488,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/woodcutter_axe.glb"
+    },
+    {
+      "bytes": 1302980,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/wooden_barrel_01.glb"
+    },
+    {
+      "bytes": 1284320,
+      "meshes": 1,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/wooden_barrel_02.glb"
+    },
+    {
+      "bytes": 1320068,
+      "meshes": 3,
+      "images": 3,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/wooden_crate.glb"
+    },
+    {
+      "bytes": 1871864,
+      "meshes": 3,
+      "images": 6,
+      "animations": [],
+      "skins": 0,
+      "mimetypes": [
+        "image/png"
+      ],
+      "path": "props/wooden_lantern.glb"
+    }
+  ]
+}

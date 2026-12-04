@@ -1,0 +1,31 @@
+# Visual Reference Index and Acceptance Briefs
+
+These images were supplied as visual references for Lumenwood. They describe composition, mood and design targets; they are not game assets, licenses, or proof of Unreal implementation. Reproduce the visual intent with independently licensed or project-authored content. The four original landscape studies and five Dec 3 images are stored under `docs/references/`. The Dec 4 throne schematic and close-up have been copied here for this migration handoff. The Dec 2 composite screenshots are represented by their extracted/canonical panels already in the repository.
+
+| Ref ID | Supplied image / local file | Visual details | Unreal acceptance criteria |
+|---|---|---|---|
+| **REF-01** | Dec 2 161818 composite; canonical panels `01-target-visual-direction-grid.jpg`, `02-ancient-fantasy-environment.jpg`, `03-realistic-flowing-water.jpg`, `04-destroyed-bridge-and-ruins.jpg`, `05-character-and-cinematic-lighting.jpg` | Four-panel target: overgrown fantasy ruins, bright tiered water, collapsed bridge, backlit knight in autumn forest. | Use panels as shared art direction; match naturalistic scale/materials, strong depth layers and readable third-person framing. |
+| **REF-02** | Dec 2 161952; `05-character-and-cinematic-lighting.jpg` | Rear-view knight with weathered armor, fur mantle and cape on a leaf-covered path; warm sun through tall forest, foreground ground detail. | Human-scale grounded stance, armor/cloth response, sun direction and readable silhouette against foliage. |
+| **REF-03** | Dec 2 162013; `02-ancient-fantasy-environment.jpg` | Ancient vertical stone architecture reclaimed by roots, multi-tier waterfalls, turquoise pool, forest canopy and bright atmospheric sky. | Layered distant/mid/near composition; water follows terrain; ruin scale reads; sky and mist retain highlight detail. |
+| **REF-04** | Dec 2 191234; `04-destroyed-bridge-and-ruins.jpg` and `06-broken-bridge-topdown-layout.jpg` | Two-panel composition: knight in misty woodland; intact arch reference for dreamlike forest masonry. Use alongside the broken-span target in REF-01. | Preserve route readability and atmospheric layering; gameplay bridge state still shows a real missing center before repair. |
+| **REF-05** | Dec 2 191217; `01-target-visual-direction-grid.jpg` | Composite target context for waterfall, bridge and cinematic lighting. | Separate each shot's acceptance criteria instead of treating the grid as a single production image. |
+| **REF-06** | Dec 2 191435; `image.png` | Layered native-game architecture diagram: rendering, world, character, physics, water, gameplay, assets, services and validation. | Translate the separation into Unreal modules/folders and single-owner state; do not copy Godot-specific boxes literally. |
+| **REF-07** | Dec 3 151739; `Screenshot 2026-12-03 151739.png` | Cathedral throne court, lancet windows, beams from left, dusty atmosphere, ornate high-backed throne to the right, guards, crimson/cream carpet and a central armored King. | Compose the eye toward the seated ruler; layer guards; preserve carpet leading lines and window beam direction; maintain face, throne and armor readability. |
+| **REF-08** | Dec 3 151757; `Screenshot 2026-12-03 151757.png` | Forest ambush at night: hunched organic creatures, one green magic source, torches, roots, skulls, tall grass and a knight with a large sword. | Distinct enemy silhouettes and attack tells; green magic stays localized; torchlight shapes forms without hiding hazards or combat. |
+| **REF-09** | Dec 3 151813; `Screenshot 2026-12-03 151813.png` | Monumental Gothic keep/gatehouse, layered towers, tall arched portcullis, wet stone, steps, cold fog and a few warm wall lights. | Establish landmark scale, gate readability, cool/warm contrast and a clear approach route. |
+| **REF-10** | Dec 3 151829; `Screenshot 2026-12-03 151829.png` | Boss arena: cloaked knight faces a huge horned armored creature with cleaver, chains/cages, smoke, debris, fire and sparks. | Boss scale and attack direction read instantly; camera preserves dodge space; effects support impacts without obscuring hit tells. |
+| **REF-11** | Dec 3 151842; `Screenshot 2026-12-03 151842.png` | Knight and Princess walking hand in hand through an amber forest, contrasting crimson cloak and pale flowing gown, sunset glow. | Natural anatomy, hair and fabric motion; calm escort pacing; emotional staging and warm light after the darker act. |
+| **REF-12** | Dec 4 090454; `docs/references/12-throne-composition.png` | Flat lighting blueprint: throne on raised platform at right, guards at left and mid-ground, high arches, directional sunlight from the left, broad red/cream carpet in foreground. | Use as a blocking map before detailed geometry; keep throne focal point, guard depth and carpet leading lines. It is a schematic, not a final look target. |
+| **REF-13** | Dec 4 090827; `docs/references/13-throne-detail.png` | Close, centered ornate gold filigree throne with deep blue tufted upholstery, dark Gothic arch, paired candle stands and blue carpet. | Build readable silhouette and layered gold craftsmanship; use controlled warm practical light against cool stone/velvet; avoid clipping metal highlights. |
+
+## Shared rendering and asset review
+
+- Review each model in neutral light before the final grade: front, side, back, three-quarter and close-up; inspect deformation where rigged.
+- Establish natural sky/white balance, grounded PBR, contact shadows and material roughness before bloom, haze and color grade.
+- Dreamy atmosphere should add depth while retaining path edges, water boundaries, enemy silhouettes, interactables and camera visibility.
+- Fire/particles need authored scale controls, capped spawn/overdraw, restrained local light and readable combat.
+- Record which reference was compared, exact camera/view, engine build, preset, resolution and actual test evidence.
+
+## Source and redistribution note
+
+The references are user-supplied screenshots/attachments. Their presence in the repository does not grant rights to redistribute any embedded third-party artwork or to turn a screenshot into a runtime asset. Keep them in documentation/reference use and verify separate licenses for production models, textures, audio, fonts and effects.

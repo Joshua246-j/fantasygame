@@ -1,0 +1,958 @@
+{
+  "audio": [
+    "footstep_earth.ogg",
+    "forest_birds_loop.ogg",
+    "forest_wind_loop.ogg",
+    "river_loop.ogg",
+    "sword_clash.ogg",
+    "sword_swing.ogg",
+    "water_splash.ogg",
+    "waterfall_loop.ogg"
+  ],
+  "textures": [
+    "forest_ground_04_diff.jpg",
+    "forest_ground_04_nor.jpg",
+    "forest_ground_04_rough.jpg",
+    "brown_mud_leaves_01_diff.jpg",
+    "brown_mud_leaves_01_nor.jpg",
+    "brown_mud_leaves_01_rough.jpg",
+    "leaves_forest_ground_diff.jpg",
+    "leaves_forest_ground_nor.jpg",
+    "leaves_forest_ground_rough.jpg",
+    "aerial_grass_rock_diff.jpg",
+    "aerial_grass_rock_nor.jpg",
+    "aerial_grass_rock_rough.jpg",
+    "cliff_side_diff.jpg",
+    "cliff_side_nor.jpg",
+    "cliff_side_rough.jpg",
+    "mossy_rock_diff.jpg",
+    "mossy_rock_nor.jpg",
+    "mossy_rock_rough.jpg",
+    "mossy_stone_wall_diff.jpg",
+    "mossy_stone_wall_nor.jpg",
+    "mossy_stone_wall_rough.jpg",
+    "mossy_cobblestone_diff.jpg",
+    "mossy_cobblestone_nor.jpg",
+    "mossy_cobblestone_rough.jpg",
+    "cobblestone_floor_08_diff.jpg",
+    "cobblestone_floor_08_nor.jpg",
+    "cobblestone_floor_08_rough.jpg",
+    "castle_wall_slates_diff.jpg",
+    "castle_wall_slates_nor.jpg",
+    "castle_wall_slates_rough.jpg",
+    "castle_brick_07_diff.jpg",
+    "castle_brick_07_nor.jpg",
+    "castle_brick_07_rough.jpg",
+    "jolcham_oak_bark_01_diff.jpg",
+    "jolcham_oak_bark_01_nor.jpg",
+    "jolcham_oak_bark_01_rough.jpg",
+    "bark_brown_01_diff.jpg",
+    "bark_brown_01_nor.jpg",
+    "bark_brown_01_rough.jpg",
+    "weathered_brown_planks_diff.jpg",
+    "weathered_brown_planks_nor.jpg",
+    "weathered_brown_planks_rough.jpg",
+    "props/chest_diff.jpg",
+    "props/chest_nor.jpg",
+    "props/crate_diff.jpg",
+    "props/crate_nor.jpg",
+    "props/barrel_diff.jpg",
+    "props/barrel_nor.jpg",
+    "props/axe_diff.jpg",
+    "props/axe_nor.jpg",
+    "moss002_diff.jpg",
+    "moss002_nor.jpg",
+    "wet_soil_diff.jpg",
+    "wet_soil_nor.jpg",
+    "water_fine_nor.jpg",
+    "royal/antique_gold_color.jpg",
+    "royal/antique_gold_normal.jpg",
+    "royal/antique_gold_roughness.jpg",
+    "royal/antique_gold_metalness.jpg",
+    "royal/blue_velvet_color.jpg",
+    "royal/blue_velvet_normal.jpg",
+    "royal/blue_velvet_roughness.jpg",
+    "royal/carpet_color.jpg",
+    "royal/carpet_normal.jpg",
+    "royal/carpet_roughness.jpg"
+  ],
+  "models": [
+    {
+      "out": "res://assets/nature/cliff_long_01.glb",
+      "source": "assets_source/polyhaven/models/coastal_cliff_01/coastal_cliff_01_1k.gltf",
+      "tris_before": 461824,
+      "tris_after": 6499,
+      "size_m": [
+        50.54,
+        6.03,
+        5.65
+      ],
+      "bytes": 1313884
+    },
+    {
+      "out": "res://assets/nature/cliff_ridge_02.glb",
+      "source": "assets_source/polyhaven/models/coastal_cliff_02/coastal_cliff_02_1k.gltf",
+      "tris_before": 943284,
+      "tris_after": 7546,
+      "size_m": [
+        28.64,
+        6.04,
+        7.04
+      ],
+      "bytes": 1384160
+    },
+    {
+      "out": "res://assets/nature/cliff_waterfall_wall.glb",
+      "source": "assets_source/polyhaven/models/mountainside/mountainside_1k.gltf",
+      "tris_before": 153472,
+      "tris_after": 5799,
+      "size_m": [
+        13.78,
+        7.12,
+        14.2
+      ],
+      "bytes": 1509232
+    },
+    {
+      "out": "res://assets/nature/rock_face_01.glb",
+      "source": "assets_source/polyhaven/models/rock_face_01/rock_face_01_1k.gltf",
+      "tris_before": 20174,
+      "tris_after": 2800,
+      "size_m": [
+        6.44,
+        4.98,
+        4.65
+      ],
+      "bytes": 1338296
+    },
+    {
+      "out": "res://assets/nature/rock_face_02.glb",
+      "source": "assets_source/polyhaven/models/rock_face_02/rock_face_02_1k.gltf",
+      "tris_before": 29566,
+      "tris_after": 2799,
+      "size_m": [
+        3.66,
+        2.89,
+        3.35
+      ],
+      "bytes": 1433476
+    },
+    {
+      "out": "res://assets/nature/river_rocks_cluster.glb",
+      "source": "assets_source/polyhaven/models/coast_rocks_05/coast_rocks_05_1k.gltf",
+      "tris_before": 771724,
+      "tris_after": 6172,
+      "size_m": [
+        4.64,
+        4.31,
+        1.53
+      ],
+      "bytes": 1559432
+    },
+    {
+      "out": "res://assets/nature/boulder_mossy_01.glb",
+      "source": "assets_source/polyhaven/models/boulder_01/boulder_01_1k.gltf",
+      "tris_before": 66122,
+      "tris_after": 26611,
+      "size_m": [
+        1.72,
+        2.48,
+        1.36
+      ],
+      "bytes": 3329676
+    },
+    {
+      "out": "res://assets/nature/fallen_log_01.glb",
+      "source": "assets_source/polyhaven/models/dead_tree_trunk_02/dead_tree_trunk_02_1k.gltf",
+      "tris_before": 83128,
+      "tris_after": 2999,
+      "size_m": [
+        5.06,
+        1.31,
+        1.32
+      ],
+      "bytes": 1423732
+    },
+    {
+      "out": "res://assets/nature/tree_stump_01.glb",
+      "source": "assets_source/polyhaven/models/tree_stump_01/tree_stump_01_1k.gltf",
+      "tris_before": 41046,
+      "tris_after": 2599,
+      "size_m": [
+        1.78,
+        1.99,
+        0.71
+      ],
+      "bytes": 1437164
+    },
+    {
+      "out": "res://assets/nature/root_cluster_01.glb",
+      "source": "assets_source/polyhaven/models/root_cluster_01/root_cluster_01_1k.gltf",
+      "tris_before": 225261,
+      "tris_after": 3199,
+      "size_m": [
+        5.36,
+        3.49,
+        1.96
+      ],
+      "bytes": 1408032
+    },
+    {
+      "out": "res://assets/nature/pine_roots.glb",
+      "source": "assets_source/polyhaven/models/pine_roots/pine_roots_1k.gltf",
+      "tris_before": 162693,
+      "tris_after": 2597,
+      "size_m": [
+        2.39,
+        2.56,
+        0.21
+      ],
+      "bytes": 2736236
+    },
+    {
+      "out": "res://assets/nature/shrub_bush_01.glb",
+      "source": "assets_source/polyhaven/models/shrub_02/shrub_02_1k.gltf",
+      "tris_before": 27254,
+      "tris_after": 3498,
+      "size_m": [
+        6.57,
+        2.52,
+        2.54
+      ],
+      "bytes": 953924
+    },
+    {
+      "out": "res://assets/nature/wildflower_patch_01.glb",
+      "source": "assets_source/polyhaven/models/periwinkle_plant/periwinkle_plant_1k.gltf",
+      "tris_before": 34350,
+      "tris_after": 2031,
+      "size_m": [
+        2.22,
+        0.57,
+        0.75
+      ],
+      "bytes": 986584
+    },
+    {
+      "out": "res://assets/nature/moss_ground_patch.glb",
+      "source": "assets_source/polyhaven/models/moss_01/moss_01_1k.gltf",
+      "tris_before": 204,
+      "tris_after": 204,
+      "size_m": [
+        0.34,
+        0.05,
+        0.06
+      ],
+      "bytes": 489504
+    },
+    {
+      "out": "res://assets/architecture/sanctuary_statue.glb",
+      "source": "assets_source/polyhaven/models/gothic_statue/gothic_statue_1k.gltf",
+      "tris_before": 27739,
+      "tris_after": 7500,
+      "size_m": [
+        2.73,
+        2.89,
+        3.22
+      ],
+      "bytes": 1785436
+    },
+    {
+      "out": "res://assets/architecture/castle_iron_gate.glb",
+      "source": "assets_source/polyhaven/models/large_iron_gate/large_iron_gate_1k.gltf",
+      "tris_before": 38140,
+      "tris_after": 5596,
+      "size_m": [
+        3.98,
+        0.13,
+        3.95
+      ],
+      "bytes": 1492300
+    },
+    {
+      "out": "res://assets/architecture/distant_keep_castle.glb",
+      "source": "assets_source/mint_cc0/medieval-stone-castle.glb",
+      "tris_before": 19814,
+      "tris_after": 10000,
+      "size_m": [
+        22.2,
+        25.6,
+        24.97
+      ],
+      "bytes": 1689148
+    },
+    {
+      "out": "res://assets/architecture/ruined_chapel.glb",
+      "source": "assets_source/mint_cc0/old-stone-church.glb",
+      "tris_before": 19216,
+      "tris_after": 9500,
+      "size_m": [
+        11.25,
+        19.86,
+        18.48
+      ],
+      "bytes": 1627912
+    },
+    {
+      "out": "res://assets/architecture/knight_memorial_statue.glb",
+      "source": "assets_source/mint_cc0/armored-fantasy-knight.glb",
+      "tris_before": 19678,
+      "tris_after": 7500,
+      "size_m": [
+        1.64,
+        1.63,
+        3.15
+      ],
+      "bytes": 1230600
+    },
+    {
+      "out": "res://assets/architecture/sanctuary_rotunda.glb",
+      "source": "assets_source/toxsam_cc0/Tower_Base_01_Art.glb",
+      "tris_before": 4704,
+      "tris_after": 4200,
+      "size_m": [
+        11.33,
+        11.33,
+        10.25
+      ],
+      "bytes": 825812
+    },
+    {
+      "out": "res://assets/architecture/temple_arch_01.glb",
+      "source": "assets_source/toxsam_cc0/TempleArch01_Art.glb",
+      "tris_before": 220,
+      "tris_after": 220,
+      "size_m": [
+        6.25,
+        24.77,
+        15.81
+      ],
+      "bytes": 376364
+    },
+    {
+      "out": "res://assets/architecture/temple_arch_02.glb",
+      "source": "assets_source/toxsam_cc0/TempleArch02_Art.glb",
+      "tris_before": 358,
+      "tris_after": 358,
+      "size_m": [
+        7.64,
+        25.43,
+        19.55
+      ],
+      "bytes": 766352
+    },
+    {
+      "out": "res://assets/props/wooden_lantern.glb",
+      "source": "assets_source/polyhaven/models/wooden_lantern_01/wooden_lantern_01_1k.gltf",
+      "tris_before": 8321,
+      "tris_after": 2597,
+      "size_m": [
+        0.3,
+        0.32,
+        0.71
+      ],
+      "bytes": 1871864
+    },
+    {
+      "out": "res://assets/props/iron_lantern.glb",
+      "source": "assets_source/polyhaven/models/Lantern_01/Lantern_01_1k.gltf",
+      "tris_before": 33902,
+      "tris_after": 2799,
+      "size_m": [
+        0.22,
+        0.18,
+        0.53
+      ],
+      "bytes": 1225332
+    },
+    {
+      "out": "res://assets/props/stone_brazier.glb",
+      "source": "assets_source/polyhaven/models/stone_fire_pit/stone_fire_pit_1k.gltf",
+      "tris_before": 3887,
+      "tris_after": 3199,
+      "size_m": [
+        1.81,
+        1.79,
+        0.49
+      ],
+      "bytes": 1217756
+    },
+    {
+      "out": "res://assets/props/treasure_chest.glb",
+      "source": "assets_source/polyhaven/models/treasure_chest/treasure_chest_1k.gltf",
+      "tris_before": 103330,
+      "tris_after": 3618,
+      "size_m": [
+        1.09,
+        0.6,
+        0.72
+      ],
+      "bytes": 1650184
+    },
+    {
+      "out": "res://assets/props/wooden_crate.glb",
+      "source": "assets_source/polyhaven/models/wooden_crate_01/wooden_crate_01_1k.gltf",
+      "tris_before": 6576,
+      "tris_after": 1815,
+      "size_m": [
+        1.15,
+        0.57,
+        0.49
+      ],
+      "bytes": 1320068
+    },
+    {
+      "out": "res://assets/props/woodcutter_axe.glb",
+      "source": "assets_source/polyhaven/models/wooden_axe_02/wooden_axe_02_1k.gltf",
+      "tris_before": 2218,
+      "tris_after": 1599,
+      "size_m": [
+        0.06,
+        0.25,
+        0.77
+      ],
+      "bytes": 1309488
+    },
+    {
+      "out": "res://assets/props/banner_01.glb",
+      "source": "assets_source/hf_cc0/banner-1.glb",
+      "tris_before": 448,
+      "tris_after": 448,
+      "size_m": [
+        1.89,
+        0.22,
+        2.8
+      ],
+      "bytes": 2138692
+    },
+    {
+      "out": "res://assets/props/banner_02.glb",
+      "source": "assets_source/hf_cc0/banner-2.glb",
+      "tris_before": 429,
+      "tris_after": 429,
+      "size_m": [
+        1.89,
+        0.22,
+        2.43
+      ],
+      "bytes": 2137132
+    },
+    {
+      "out": "res://assets/props/smith_anvil.glb",
+      "source": "assets_source/hf_cc0/anvil.glb",
+      "tris_before": 750,
+      "tris_after": 750,
+      "size_m": [
+        1.06,
+        0.39,
+        0.55
+      ],
+      "bytes": 793776
+    },
+    {
+      "out": "res://assets/equipment/hero_longsword.glb",
+      "source": "assets_source/polyhaven/models/antique_estoc/antique_estoc_1k.gltf",
+      "tris_before": 8246,
+      "tris_after": 4199,
+      "size_m": [
+        0.27,
+        0.11,
+        1.1
+      ],
+      "bytes": 1519116
+    },
+    {
+      "out": "res://assets/equipment/hero_shield.glb",
+      "source": "assets_source/polyhaven/models/kite_shield/kite_shield_1k.gltf",
+      "tris_before": 10306,
+      "tris_after": 4198,
+      "size_m": [
+        0.34,
+        0.08,
+        0.86
+      ],
+      "bytes": 2095088
+    },
+    {
+      "out": "res://assets/equipment/guardian_hammer.glb",
+      "source": "assets_source/polyhaven/models/ornate_war_hammer/ornate_war_hammer_1k.gltf",
+      "tris_before": 5192,
+      "tris_after": 3599,
+      "size_m": [
+        0.33,
+        0.08,
+        1.64
+      ],
+      "bytes": 1362220
+    },
+    {
+      "out": "res://assets/nature/scan_fern.glb",
+      "source": "assets_source/tree_scene/TerraScansFree_OBJ/TerraScansFree_OBJ/Plants/Fern_1/Fern_1.obj",
+      "tris_before": 674,
+      "tris_after": 674,
+      "size_m": [
+        1.03,
+        1.17,
+        0.42
+      ],
+      "bytes": 576776
+    },
+    {
+      "out": "res://assets/nature/forest_mushroom.glb",
+      "source": "assets_source/tree_scene/TerraScansFree_OBJ/TerraScansFree_OBJ/Debris/Mushroom_6/Mushroom_6.obj",
+      "tris_before": 19979,
+      "tris_after": 897,
+      "size_m": [
+        0.08,
+        0.08,
+        0.28
+      ],
+      "bytes": 907428
+    },
+    {
+      "out": "res://assets/nature/scan_fallen_log.glb",
+      "source": "assets_source/tree_scene/TerraScansFree_OBJ/TerraScansFree_OBJ/Tree_Trunks_Logs/Log_6/Log_6.obj",
+      "tris_before": 16218,
+      "tris_after": 1600,
+      "size_m": [
+        0.86,
+        3.18,
+        0.52
+      ],
+      "bytes": 955100
+    },
+    {
+      "out": "res://assets/nature/scan_boulder.glb",
+      "source": "assets_source/tree_scene/TerraScansFree_OBJ/TerraScansFree_OBJ/Rocks/Rock_1/Rock_1.obj",
+      "tris_before": 68865,
+      "tris_after": 2000,
+      "size_m": [
+        2.66,
+        3.03,
+        1.18
+      ],
+      "bytes": 1074652
+    },
+    {
+      "out": "res://assets/nature/scan_stump.glb",
+      "source": "assets_source/tree_scene/TerraScansFree_OBJ/TerraScansFree_OBJ/Tree_Stumps/Broken_Snowy_Stump/Broken_Snowy_Stump.obj",
+      "tris_before": 143816,
+      "tris_after": 3226,
+      "size_m": [
+        1.26,
+        0.87,
+        1.51
+      ],
+      "bytes": 1802684
+    },
+    {
+      "out": "res://assets/architecture/mossy_brick_rubble.glb",
+      "source": "assets_source/tree_scene/TerraScansFree_OBJ/TerraScansFree_OBJ/Rubble/Mossy_Brick/Mossy_Brick.obj",
+      "tris_before": 10022,
+      "tris_after": 900,
+      "size_m": [
+        0.65,
+        0.51,
+        0.29
+      ],
+      "bytes": 927956
+    },
+    {
+      "out": "res://assets/props/camp_pumpkin.glb",
+      "source": "assets_source/tree_scene/TerraScansFree_OBJ/TerraScansFree_OBJ/Food_Crops/Pumpkin/Pumpkin.obj",
+      "tris_before": 11116,
+      "tris_after": 848,
+      "size_m": [
+        0.36,
+        0.35,
+        0.35
+      ],
+      "bytes": 759928
+    },
+    {
+      "out": "res://assets/nature/autumn_leaf_scan.glb",
+      "source": "assets_source/tree_scene/TerraScansFree_OBJ/TerraScansFree_OBJ/Leafs/Autumn_Leaf_5_B/Autumn_Leaf_5_B.obj",
+      "tris_before": 20,
+      "tris_after": 20,
+      "size_m": [
+        0.14,
+        0.2,
+        0.03
+      ],
+      "bytes": 119016
+    },
+    {
+      "out": "res://assets/architecture/fort_piece_01.glb",
+      "source": "assets_source/polyhaven/models/modular_fort_01/modular_fort_01_1k.gltf#modular_fort_01_tower_round",
+      "tris_before": 4772,
+      "tris_after": 2400,
+      "size_m": [
+        10.77,
+        10.77,
+        9.18
+      ],
+      "bytes": 2839564
+    },
+    {
+      "out": "res://assets/architecture/fort_piece_02.glb",
+      "source": "assets_source/polyhaven/models/modular_fort_01/modular_fort_01_1k.gltf#modular_fort_01_wall_thick_straight_02",
+      "tris_before": 5996,
+      "tris_after": 2400,
+      "size_m": [
+        2.87,
+        9.9,
+        5.8
+      ],
+      "bytes": 2833288
+    },
+    {
+      "out": "res://assets/architecture/fort_piece_03.glb",
+      "source": "assets_source/polyhaven/models/modular_fort_01/modular_fort_01_1k.gltf#modular_fort_01_wall_thick_straight_01",
+      "tris_before": 2340,
+      "tris_after": 2340,
+      "size_m": [
+        2.84,
+        9.9,
+        5.8
+      ],
+      "bytes": 2804120
+    },
+    {
+      "out": "res://assets/architecture/fort_piece_04.glb",
+      "source": "assets_source/polyhaven/models/modular_fort_01/modular_fort_01_1k.gltf#modular_fort_01_wall_walkway_corner_01",
+      "tris_before": 140,
+      "tris_after": 140,
+      "size_m": [
+        5.22,
+        5.22,
+        5.12
+      ],
+      "bytes": 2706648
+    },
+    {
+      "out": "res://assets/architecture/fort_piece_05.glb",
+      "source": "assets_source/polyhaven/models/modular_fort_01/modular_fort_01_1k.gltf#modular_fort_01_wall_stairs_straight_01",
+      "tris_before": 1196,
+      "tris_after": 1196,
+      "size_m": [
+        2.41,
+        10.08,
+        5.12
+      ],
+      "bytes": 2753444
+    },
+    {
+      "out": "res://assets/nature/mossy_rock_01.glb",
+      "source": "assets_source/polyhaven/models/rock_moss_set_01/rock_moss_set_01_1k.gltf#rock_moss_set_01_rock01",
+      "tris_before": 11000,
+      "tris_after": 1400,
+      "size_m": [
+        3.01,
+        4.58,
+        2.0
+      ],
+      "bytes": 864968
+    },
+    {
+      "out": "res://assets/nature/mossy_rock_02.glb",
+      "source": "assets_source/polyhaven/models/rock_moss_set_01/rock_moss_set_01_1k.gltf#rock_moss_set_01_rock02",
+      "tris_before": 10996,
+      "tris_after": 1400,
+      "size_m": [
+        3.57,
+        4.42,
+        1.69
+      ],
+      "bytes": 867420
+    },
+    {
+      "out": "res://assets/nature/mossy_rock_03.glb",
+      "source": "assets_source/polyhaven/models/rock_moss_set_01/rock_moss_set_01_1k.gltf#rock_moss_set_01_rock06",
+      "tris_before": 8994,
+      "tris_after": 1399,
+      "size_m": [
+        2.89,
+        3.73,
+        1.69
+      ],
+      "bytes": 859556
+    },
+    {
+      "out": "res://assets/nature/mossy_rock_04.glb",
+      "source": "assets_source/polyhaven/models/rock_moss_set_01/rock_moss_set_01_1k.gltf#rock_moss_set_01_rock04",
+      "tris_before": 10589,
+      "tris_after": 1399,
+      "size_m": [
+        2.88,
+        2.67,
+        2.39
+      ],
+      "bytes": 861696
+    },
+    {
+      "out": "res://assets/nature/river_stone_01.glb",
+      "source": "assets_source/polyhaven/models/rock_moss_set_02/rock_moss_set_02_1k.gltf#rock_moss_set_02_rock07",
+      "tris_before": 9826,
+      "tris_after": 1400,
+      "size_m": [
+        2.28,
+        1.64,
+        1.01
+      ],
+      "bytes": 1046700
+    },
+    {
+      "out": "res://assets/nature/river_stone_02.glb",
+      "source": "assets_source/polyhaven/models/rock_moss_set_02/rock_moss_set_02_1k.gltf#rock_moss_set_02_rock11",
+      "tris_before": 8000,
+      "tris_after": 1400,
+      "size_m": [
+        2.64,
+        2.07,
+        1.76
+      ],
+      "bytes": 1045572
+    },
+    {
+      "out": "res://assets/nature/river_stone_03.glb",
+      "source": "assets_source/polyhaven/models/rock_moss_set_02/rock_moss_set_02_1k.gltf#rock_moss_set_02_rock13",
+      "tris_before": 7928,
+      "tris_after": 1400,
+      "size_m": [
+        2.83,
+        1.54,
+        1.7
+      ],
+      "bytes": 1045560
+    },
+    {
+      "out": "res://assets/nature/river_stone_04.glb",
+      "source": "assets_source/polyhaven/models/rock_moss_set_02/rock_moss_set_02_1k.gltf#rock_moss_set_02_rock10",
+      "tris_before": 8000,
+      "tris_after": 1399,
+      "size_m": [
+        2.97,
+        2.09,
+        1.04
+      ],
+      "bytes": 1043712
+    },
+    {
+      "out": "res://assets/nature/fern_clump_01.glb",
+      "source": "assets_source/polyhaven/models/fern_02/fern_02_1k.gltf#fern_02_b",
+      "tris_before": 2384,
+      "tris_after": 1200,
+      "size_m": [
+        1.83,
+        1.66,
+        0.79
+      ],
+      "bytes": 714768
+    },
+    {
+      "out": "res://assets/nature/fern_clump_02.glb",
+      "source": "assets_source/polyhaven/models/fern_02/fern_02_1k.gltf#fern_02_c",
+      "tris_before": 2248,
+      "tris_after": 1200,
+      "size_m": [
+        1.62,
+        1.42,
+        0.65
+      ],
+      "bytes": 714644
+    },
+    {
+      "out": "res://assets/nature/fern_clump_03.glb",
+      "source": "assets_source/polyhaven/models/fern_02/fern_02_1k.gltf#fern_02_a",
+      "tris_before": 784,
+      "tris_after": 784,
+      "size_m": [
+        1.02,
+        1.13,
+        0.53
+      ],
+      "bytes": 698820
+    },
+    {
+      "out": "res://assets/props/wooden_barrel_01.glb",
+      "source": "assets_source/polyhaven/models/wooden_barrels_01/wooden_barrels_01_1k.gltf#wooden_barrels_01_barrel02",
+      "tris_before": 11278,
+      "tris_after": 1800,
+      "size_m": [
+        0.88,
+        0.88,
+        1.06
+      ],
+      "bytes": 1302980
+    },
+    {
+      "out": "res://assets/props/wooden_barrel_02.glb",
+      "source": "assets_source/polyhaven/models/wooden_barrels_01/wooden_barrels_01_1k.gltf#wooden_barrels_01_barrel01",
+      "tris_before": 11184,
+      "tris_after": 1800,
+      "size_m": [
+        0.88,
+        0.88,
+        1.06
+      ],
+      "bytes": 1284320
+    },
+    {
+      "out": "res://assets/nature/bark_debris_01.glb",
+      "source": "assets_source/polyhaven/models/bark_debris_01/bark_debris_01_1k.gltf#bark_debris_01_d",
+      "tris_before": 41234,
+      "tris_after": 1000,
+      "size_m": [
+        0.2,
+        0.91,
+        0.16
+      ],
+      "bytes": 1424524
+    },
+    {
+      "out": "res://assets/nature/bark_debris_02.glb",
+      "source": "assets_source/polyhaven/models/bark_debris_01/bark_debris_01_1k.gltf#bark_debris_01_b",
+      "tris_before": 48622,
+      "tris_after": 1000,
+      "size_m": [
+        0.3,
+        0.69,
+        0.13
+      ],
+      "bytes": 1423920
+    },
+    {
+      "out": "res://assets/nature/bark_debris_03.glb",
+      "source": "assets_source/polyhaven/models/bark_debris_01/bark_debris_01_1k.gltf#bark_debris_01_c",
+      "tris_before": 65062,
+      "tris_after": 999,
+      "size_m": [
+        0.22,
+        0.86,
+        0.15
+      ],
+      "bytes": 1432048
+    },
+    {
+      "out": "res://assets/nature/forest_roots_01.glb",
+      "source": "assets_source/polyhaven/models/root_cluster_02/root_cluster_02_1k.gltf#root_cluster_02_a",
+      "tris_before": 213939,
+      "tris_after": 1711,
+      "size_m": [
+        2.1,
+        3.3,
+        0.28
+      ],
+      "bytes": 1174360
+    },
+    {
+      "out": "res://assets/nature/forest_roots_02.glb",
+      "source": "assets_source/polyhaven/models/root_cluster_02/root_cluster_02_1k.gltf#root_cluster_02_f",
+      "tris_before": 37478,
+      "tris_after": 1400,
+      "size_m": [
+        0.48,
+        1.81,
+        0.2
+      ],
+      "bytes": 1158764
+    },
+    {
+      "out": "res://assets/nature/forest_roots_03.glb",
+      "source": "assets_source/polyhaven/models/root_cluster_02/root_cluster_02_1k.gltf#root_cluster_02_d",
+      "tris_before": 30754,
+      "tris_after": 1399,
+      "size_m": [
+        0.46,
+        1.42,
+        0.17
+      ],
+      "bytes": 1159800
+    },
+    {
+      "out": "res://assets/nature/forest_roots_04.glb",
+      "source": "assets_source/polyhaven/models/root_cluster_02/root_cluster_02_1k.gltf#root_cluster_02_b",
+      "tris_before": 18147,
+      "tris_after": 1400,
+      "size_m": [
+        0.47,
+        1.13,
+        0.13
+      ],
+      "bytes": 1155224
+    },
+    {
+      "out": "res://assets/nature/tree_willow_01.glb",
+      "source": "assets_source/tree_scene/low-poly-tree-scene-free/source/LowPolyTrees.blend#Bark.001,Leaves",
+      "tris_after": 4599,
+      "size_m": [
+        4.41,
+        4.87,
+        6.12
+      ],
+      "bytes": 2907256
+    },
+    {
+      "out": "res://assets/nature/tree_willow_02.glb",
+      "source": "assets_source/tree_scene/low-poly-tree-scene-free/source/LowPolyTrees.blend#Bark,Leaves.001",
+      "tris_after": 1806,
+      "size_m": [
+        3.35,
+        3.27,
+        5.52
+      ],
+      "bytes": 2755808
+    },
+    {
+      "out": "res://assets/nature/grass_clump_scanned.glb",
+      "source": "assets_source/tree_scene/low-poly-tree-scene-free/source/LowPolyTrees.blend#Grass_B_Low_Dense",
+      "tris_after": 80,
+      "size_m": [
+        0.8,
+        0.81,
+        0.35
+      ],
+      "bytes": 354780
+    },
+    {
+      "out": "res://assets/nature/woodland_deer.glb",
+      "source": "assets_source/oga_cc0/deer1.blend",
+      "tris_after": 4926,
+      "actions": [
+        "Die.000",
+        "Die.001",
+        "Eat.001",
+        "Idle",
+        "Idle.000",
+        "Idle.001",
+        "LookAround.000",
+        "LookAround.001",
+        "Run",
+        "Stand"
+      ],
+      "bytes": 801828
+    },
+    {
+      "out": "res://assets/architecture/royal_throne_gothic.glb",
+      "source": "tools/build_royal_throne.py (project-authored geometry; AmbientCG CC0 PBR maps)",
+      "tris_after": 9636,
+      "size_m": [
+        3.55,
+        3.92,
+        1.95
+      ],
+      "materials": 4,
+      "bytes": 941528,
+      "license": "Project-owned model; AmbientCG CC0-1.0 maps"
+    },
+    {
+      "out": "res://assets/characters/ForestStalker.glb",
+      "source": "assets_source/candidates/oga/forest_monster_extracted/forest-monster-final.blend",
+      "tris_after": 5562,
+      "bones": 76,
+      "actions": ["Attack", "Dying", "Idle", "Melee_Hold", "Stand", "Walk"],
+      "bytes": 13553272,
+      "license": "CC0-1.0 (Čestmír Dammer / CDmir); source license and textures documented in assets_source/candidates/oga/forest_monster_extracted/Licenses.txt"
+    }
+  ]
+}

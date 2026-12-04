@@ -1,0 +1,47 @@
+# Dependencies, Caches & Tool Binaries
+node_modules/
+**/node_modules/
+studio/dist/
+dist/
+*.tsbuildinfo
+.vite/
+studio/.vite/
+studio/.cache/
+.cache/
+coverage/
+*.tmp
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example
+
+# Native Godot Tooling & Large Offline Source/Work Caches
+tools/godot/
+tools/downloads/
+assets_source/
+assets_work/
+game/.godot/
+builds/
+/characters model/
+/water/
+
+# Local user/session data and generated application caches
+/.andromity/
+/.local_appdata/
+/.test_appdata/
+
+# Unreal Engine generated output (keep .uproject, Config, Content, Source and Plugins)
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/.vs/
+**/.idea/
+*.sln
+*.suo
+*.VC.db
+*.opendb
